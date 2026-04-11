@@ -18,7 +18,7 @@ O arquivo principal deste repositório, **[INTRODUÇÃO-1.pdf](./INTRODUÇÃO-1.
 2. **Prototipagem de Interface:** Telas do sistema desenhadas para facilitar a usabilidade no campo (desenvolvidas via Canva).
 
 ## 🛠️ Tecnologias Utilizadas
-* **Modelagem:** BrModelo e DIA (ou a ferramenta que você usou para o diagrama).
+* **Modelagem:** BrModelo e DIA.
 * **Documentação e UI:** Canva.
 * **Gestão:** Git e GitHub.
 
